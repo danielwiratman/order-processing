@@ -1,0 +1,13 @@
+### 
+
+@hostname = http://localhost:3000
+
+
+### Create Order
+
+POST {{hostname}}/api/orders HTTP/1.1
+Content-Type: application/json
+
+{
+  "item_id": "29325108-940f-4285-97a6-2b5bf4a716c0"
+}
